@@ -1,0 +1,6 @@
+#review{display:flex;align-items:center;justify-content:center;gap:12px;background:#202732;color:white;font:600 13px/18px Arial,sans-serif;padding:6px 10px}
+#review a{color:inherit;padding:5px;min-width:26px;text-align:center;border-radius:4px}
+#review a:focus-visible{outline:2px solid white}
+#review a[aria-current]{background:white;color:#202732}
+#review span{color:#d3e0ef}
+@media(max-width:390px){#review{font-size:12px;gap:4px}}

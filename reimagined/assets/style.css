@@ -1,0 +1,87 @@
+/*
+Theme Name: ICSR Reimagined
+Description: Guangzhou conference theme. Requires the ICSR Conference plugin.
+Version: 1.0.0
+Requires PHP: 8.1
+License: GPL-2.0-or-later
+*/
+.reimagined{--bg:#faf7ee;--ink:#13232c;--link:#13232c;--ring:#ac300d;--rule:#13232c;--max:1280px;--menu:#faf7ee;--nav:#13232c;--hover:#ffe5b3;font:17px/1.55 Space,Arial,sans-serif}
+.mast{display:flex;align-items:center;justify-content:space-between;margin:auto;width:min(var(--max),88%);border-bottom:2px solid;padding:20px 0}
+.bar,#nav{width:auto;margin:0}
+.brand{gap:9px}
+.brand img{width:53px}
+.brand strong{font-size:24px;letter-spacing:-.045em}
+.brand small{display:none}
+#nav{gap:clamp(18px,2.5vw,38px);font-size:16px;font-weight:600}
+#nav>li>a+button{padding:10px 0 10px 9px}
+#nav>li.active::before{content:"";width:8px;height:8px;border-radius:50%;background:#de4824;margin-right:6px}
+#nav>li>a:hover,#nav>li>button:hover{text-decoration:underline;text-underline-offset:5px}
+#nav ul{border:2px solid;box-shadow:5px 5px 0}
+main{padding-bottom:80px}
+.lead{display:grid;grid-template-columns:1.03fr 1fr;align-items:center;gap:2%;padding:48px 0 54px}
+.focus,.crumb,.news h2{font:700 14px/1.4 "Courier New",monospace;letter-spacing:.045em;text-transform:uppercase}
+.focus{display:flex;align-items:center;gap:10px}
+.focus::before{content:"";display:inline-block;width:24px;height:24px;background:repeating-conic-gradient(#e54c26 0deg 12deg,transparent 12deg 30deg);border-radius:50%}
+h1{font-weight:700;letter-spacing:-.045em;font-size:clamp(48px,6.5vw,104px);line-height:1}
+.lead h1{font-size:clamp(26px,2.45vw,38px);letter-spacing:-.045em;line-height:1.08;max-width:23ch}
+.display-name{display:block;font-size:clamp(60px,8.7vw,126px);letter-spacing:-.054em;line-height:.86;margin:28px 0 24px;text-wrap:wrap;max-width:8ch}
+.location{margin:28px 0;font-size:18px}
+.poster img{width:100%;animation:arrive .6s ease-out both}
+@keyframes arrive{from{opacity:.25;transform:translateY(12px)}to{opacity:1;transform:none}}
+.action{font-size:16px;font-weight:600;display:inline-block;border:2px solid;padding:11px 17px;text-decoration:none;transition:transform .18s,box-shadow .18s}
+.action:first-child{background:#ff855f}
+.action:hover{transform:translate(-3px,-3px);box-shadow:4px 4px 0}
+.overview{border-top:2px solid;display:grid;grid-template-columns:1fr 1fr;gap:6%;padding-top:42px}
+h2,caption{font-size:clamp(30px,3vw,44px);letter-spacing:-.04em}
+.overview p{font-size:19px;max-width:48ch}
+.news{margin-top:32px}
+.news h2{background:#ffd26a;display:inline-block;padding:4px 10px}
+.news p{font-size:17px;margin:10px 0}
+table{margin-top:15px}
+th,td{font-size:16px}
+.page-heading{display:flex;align-items:center;justify-content:space-between;gap:4%;padding:42px 0;border-bottom:2px solid;margin-bottom:36px}
+.page-heading img{width:19%}
+.page-heading p{max-width:53ch;font-size:21px;margin-bottom:0}
+.crumb{margin-bottom:30px}
+.people,.chapters{counter-reset:row}
+.people section,.chapters section{display:grid;grid-template-columns:40px 39% 1fr;gap:3%;border-bottom:1px solid;padding:34px 0;counter-increment:row}
+.people section::before,.chapters section::before{content:counter(row,decimal-leading-zero);font:700 18px/1.4 monospace;color:#af3718}
+.people h2,.chapters h2{font-size:clamp(24px,2.4vw,36px)}
+.person h3{font-size:25px;letter-spacing:-.045em}
+.person,.pending,.chapters section div{grid-column:3}
+.chapters section p,.pending{margin-top:0}
+.inner .dates{display:grid;grid-template-columns:repeat(3,1fr);gap:3%}
+.inner table{align-self:start}
+caption{background:#a4dcd1;padding:13px 12px;font-size:26px}
+table:nth-child(2) caption{background:#ff986e}
+table:nth-child(3) caption{background:#ffd26a}
+.inner .related{margin-top:42px}
+footer{background:#13232c;color:#faf7ee}
+footer a{color:inherit}
+.bottom{padding-block:32px}
+@media(max-width:1050px){
+ #nav{gap:16px;font-size:14px}
+ .action{font-size:14px;padding:10px}
+ .location{font-size:16px}
+ .inner .dates{display:block}
+ .inner table{margin-block:30px}
+}
+@media(max-width:900px){.brand strong{font-size:19px}.brand img{width:40px}#nav{gap:12px}}
+@media(max-width:800px){
+ .mast{padding:12px 0}
+ .lead,.overview{grid-template-columns:1fr;gap:25px;padding:32px 0}
+ .lead h1{font-size:29px}
+ .display-name{font-size:clamp(62px,17vw,96px);margin:22px 0}
+ .location{margin:18px 0}
+ .related{gap:8px}
+ .poster{width:min(440px,100%);margin:auto}
+ .page-heading img{display:none}
+ .page-heading{padding:30px 0;margin-bottom:8px}
+ .page-heading p,.overview p{font-size:17px}
+ .people section,.chapters section{grid-template-columns:26px 1fr;gap:14px;padding-block:24px}
+ .person,.pending,.chapters section div{grid-column:2}
+ .person h3{font-size:21px}
+ .inner .city{margin-top:24px}
+ main{padding-bottom:44px}
+ #nav>li.active::before{display:none}
+}

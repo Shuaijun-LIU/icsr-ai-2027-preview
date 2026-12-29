@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design review · ICSR + AI 2027</title>
+<link rel="icon" href="classic/assets/mark.svg">
+<style>
+@font-face{font-family:Space;src:url(classic/assets/space.woff2) format('woff2');font-weight:300 700}
+*{box-sizing:border-box}
+body{background:#f4f5f2;color:#192932;font:17px/1.5 Space,Arial,sans-serif;margin:0}
+main{margin:auto;width:min(92%,1550px)}
+header,.chooser,a span,footer,.title{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{padding:24px 0;border-bottom:1px solid #aab3b6}
+header strong{font-size:22px;letter-spacing:-.04em}
+header span,footer{font-size:15px;color:#455966}
+.title{padding:clamp(30px,5vw,82px) 0 32px;align-items:end;flex-wrap:wrap}
+h1{font-size:clamp(36px,5.2vw,82px);line-height:1;margin:0;letter-spacing:-.06em}
+.chooser{font-size:16px;font-weight:600}
+select{background:white;color:#192932;border:1px solid #81919a;border-radius:7px;padding:11px 24px 11px 12px;font:inherit}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,28px)}
+a{display:block;color:inherit;text-decoration:none;background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 15px #20303a0f;border:1px solid #d4dce0}
+a:hover,a:focus-visible{outline:3px solid #13776e;outline-offset:3px}
+a span{padding:16px 20px;font-size:clamp(18px,1.6vw,26px);font-weight:700;letter-spacing:-.035em}
+a img{display:block;width:100%;aspect-ratio:1.6;border-bottom:1px solid #e1e4e7}
+footer{margin:32px 0;padding-top:20px;border-top:1px solid #aab3b6}
+@media(max-width:800px){section{grid-template-columns:1fr;gap:24px}header span{font-size:13px}header strong{font-size:18px}.title,.chooser,footer{align-items:start;flex-direction:column}.chooser{gap:6px;width:100%}select{width:100%}}
+</style></head>
+<body><main>
+<header><strong>ICSR + AI 2027</strong><span>Guangzhou, China</span></header>
+<div class="title"><h1>Design review</h1><label class="chooser">Compare a page<select id="route"><option value="home">Home</option><option value="about">About</option><option value="committee">Committee</option><option value="important-dates">Important Dates</option><option value="venue">Venue</option><option value="contact">Contact</option><option value="sponsorship">Sponsorship</option><option value="call-for-papers">Call for Papers</option><option value="submission">Submission</option><option value="registration">Registration</option><option value="programme">Programme</option><option value="speakers">Speakers</option><option value="proceedings">Proceedings</option><option value="media">Media</option></select></label></div>
+<section aria-label="Website previews"><a data-design="classic" href="classic/index.html"><img alt="" src="classic/shots/home.jpg"><span>A · Classic<b aria-hidden="true">↗</b></span></a><a data-design="enhanced" href="enhanced/index.html"><img alt="" src="enhanced/shots/home.jpg"><span>B · Enhanced<b aria-hidden="true">↗</b></span></a><a data-design="reimagined" href="reimagined/index.html"><img alt="" src="reimagined/shots/home.jpg"><span>C · Reimagined<b aria-hidden="true">↗</b></span></a></section>
+<footer><span>Select a design to explore it. Use A, B or C to switch designs on the same page.</span><span>Preview only · No submissions or payments</span></footer>
+</main><script>
+const select=document.querySelector('#route');
+function update(){
+ const slug=location.hash.slice(1);
+ select.value=[...select.options].some(o=>o.value===slug)?slug:'home';
+ document.querySelectorAll('[data-design]').forEach(card=>{
+  const name=card.dataset.design;
+  card.href=name+'/'+(select.value==='home'?'':select.value+'/')+'index.html';
+  card.querySelector('img').src=name+'/shots/'+select.value+'.jpg';
+ });
+}
+select.onchange=()=>location.hash=select.value;
+addEventListener('hashchange',update);
+update();
+</script></body></html>

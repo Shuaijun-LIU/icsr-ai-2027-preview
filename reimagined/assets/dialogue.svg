@@ -1,0 +1,63 @@
+<svg viewBox="0 0 600 540" xmlns="http://www.w3.org/2000/svg" fill="none">
+<title>A person and a social robot in conversation by the Canton Tower</title>
+<defs>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#183438"/></pattern>
+  <pattern id="stripes" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V10" stroke="#131f27" stroke-width="3"/></pattern>
+  <clipPath id="frame"><path d="M10 530V270a290 260 0 0 1 580 0v260Z"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="#ffd26a" d="M0 0h600v540H0z"/>
+<circle cx="301" cy="265" r="218" fill="#ffebbd"/>
+<path d="M0 418h224v-65h12v-9h12v74h9v-30h17v30h68v-64l11-6v70h9v-89l15-4v93h80v62H0Z" fill="#ffb644"/>
+<g stroke="#ef7540" stroke-width="2">
+<path d="M305 194v48m0 198 12-198h-24l29 198m-36 0 31-198m-24 0 7 198"/>
+<path d="M293 251h24m-23 12h22m-21 16h20m-19 18h17m-16 22h15m-14 24h14m-18 26h21m-26 29h30"/>
+</g>
+<path fill="#79d7cd" d="M0 424h600v110H0z"/>
+<path d="M0 457q115-32 252-8t338 0M20 493q139-29 242-9t314-8M0 515q145-18 284-6t300 0" stroke="#fcf6e9" stroke-width="2"/>
+<!-- Human profile -->
+<circle cx="557" cy="149" r="73" fill="#13232c"/>
+<path d="M379 213a123 123 0 1 1 190 118l-17 84H443l11-114Z" fill="#13232c"/>
+<path fill="#f2714e" d="M392 173q-17 22-19 75l-25 41q-5 7 3 10l19 5q-3 54 27 54l41-6-3 55 84 15-9-123q23-60-28-38l-25-72Z"/>
+<path d="M382 239q17-13 35 0m-44 79q20 3 26-7" stroke="#13232c" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="394" cy="258" rx="5" ry="10" fill="#13232c"/>
+<circle cx="422" cy="288" r="16" fill="#ff9c6f"/>
+<path d="M377 222q2-83 95-98 47-3 77 40l-28 80-39 28-22-7-8-83q-16 42-75 40Z" fill="#13232c"/>
+<path d="M483 294q-8-27 11-31c22-5 23 31-2 40" stroke="#13232c" stroke-width="3"/>
+<circle cx="493" cy="308" r="7" fill="#ffd26a"/>
+<path d="m439 351 32-8-35 39Z" fill="#13232c"/>
+<path d="m424 382 106-5 14 30q74 22 80 136H346q-4-98 80-125Z" fill="#067773"/>
+<path d="m426 418 118-11m-83 138q-9-86 75-93" stroke="#13232c" stroke-width="4"/>
+<path d="M482 542q6-72 115-80v80Z" fill="url(#dots)"/>
+<path d="M550 142q26 14 53 3m-54-16q35 7 54-14m-45 41q18 18 46 17" stroke="#ffd26a" stroke-width="2"/>
+<!-- Robot -->
+<g stroke="#13232c" stroke-width="5">
+<path d="m100 197-14-59"/>
+<circle cx="84" cy="130" r="13" fill="#fa714d"/>
+<path d="M81 344h84v87H81Z" fill="#13232c"/>
+<path d="M91 350h65v68H91Z" fill="url(#stripes)" stroke="#79d7cd" stroke-width="9" stroke-dasharray="4 8"/>
+<path d="M6 268q0-90 104-90h59q83 0 83 92v32q0 62-65 65H95Q6 367 6 280Z" fill="#fffaf0"/>
+<path d="M108 182q-52 13-52 91t61 91H78q-69-4-69-89t99-93Z" fill="#79d7cd" stroke="none"/>
+<rect x="103" y="215" width="157" height="120" rx="52" fill="#13232c"/>
+<circle cx="57" cy="277" r="40" fill="#f9f5e9"/>
+<circle cx="57" cy="277" r="27" fill="#79d7cd"/>
+<path d="M-50 547q6-148 165-148h24q106 0 106 148Z" fill="#fffaf0"/>
+<path d="M-50 547q30-132 151-144-65 32-59 144" fill="#79d7cd" stroke="none"/>
+<circle cx="69" cy="537" r="63" fill="#79d7cd"/>
+<circle cx="69" cy="537" r="45" fill="url(#stripes)"/>
+<path d="M176 455h34l7 13h-38Z" fill="#f2714e"/>
+</g>
+<g stroke="#91f8e5" stroke-linecap="round">
+<path d="M162 254v18m67-18v18" stroke-width="13"/>
+<path d="M178 296q15 16 33-1" stroke-width="6"/>
+</g>
+<path d="M119 282h20m-20 7h20" stroke="#ff8359" stroke-width="4"/>
+<!-- Conversation -->
+<path d="M228 83q0-25 26-25h87q27 0 27 25v35q0 24-27 24h-13l-1 26-30-26h-43q-26 0-26-24Z" fill="#13232c"/>
+<g stroke="#fffaf0" stroke-linecap="round" stroke-width="7">
+<path d="M255 97v6m14-17v29m14-22v14m14-32v50m14-37v24m14-31v38m14-24v10"/>
+</g>
+<path d="m275 253 11-10m-9 30h12m-14 18 11 8M341 249l-9-9m5 32h-10" stroke="#13232c" stroke-width="4" stroke-linecap="round"/>
+<path d="M163 113q28 0 28-31 0 31 28 31-28 0-28 32 0-32-28-32M402 82q17 0 17-21 0 21 17 21-17 0-17 20 0-20-17-20" fill="#f26948"/>
+</g>
+</svg>

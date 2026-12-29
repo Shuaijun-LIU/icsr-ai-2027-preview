@@ -1,0 +1,97 @@
+/*
+Theme Name: ICSR Enhanced
+Description: Guangzhou conference theme. Requires the ICSR Conference plugin.
+Version: 1.0.0
+Requires PHP: 8.1
+License: GPL-2.0-or-later
+*/
+.enhanced{--bg:#f8fafb;--ink:#132e48;--link:#006775;--ring:#db7033;--rule:#d5e1e5;--max:1140px;--menu:#fff;--nav:#15344d;--hover:#e2f4f2;font:16px/1.7 Arial,sans-serif}
+.mast,footer{background:#0e2c46;color:white}
+.bar{min-height:116px;padding:20px 0}
+.brand img{width:76px}
+.brand strong{font:700 34px/1.15 Space,Arial;letter-spacing:-.05em}
+.brand small{margin-top:5px;color:#c9e1ed;font-size:15px}
+.mast-info{text-align:right;font:bold 17px/1.5 Space,Arial}
+.mast-info span{color:#a8e5e1;font-size:15px;font-weight:500}
+nav{background:white;color:var(--ink);box-shadow:0 2px 10px #122e4612}
+#nav{gap:clamp(24px,4vw,66px);font-weight:600}
+#nav>li{height:56px;border-bottom:3px solid transparent}
+#nav>li>a+button{padding:12px 5px 12px 12px}
+#nav>li.active,#nav>li:hover{color:var(--link);border-color:#008689}
+#nav ul{border-top:3px solid #008689}
+main{margin-block:52px 80px}
+.lead{display:flex;align-items:stretch;position:relative;isolation:isolate;background:#0e2c46;color:#fff;border-radius:18px;overflow:hidden}
+.lead .city{position:absolute;inset:0 0 0 26%;z-index:-2}
+.lead .city img{width:100%;height:100%;object-fit:cover}
+.lead::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0e2c46 26%,#0e2c46ef 32%,#0e2c46a8 52%,#0e2c4612 80%);z-index:-1}
+.lead-text{padding:54px 5%;display:flex;flex-direction:column;align-items:start}
+h1{font:600 clamp(38px,4vw,56px)/1.1 Georgia,serif;letter-spacing:-.03em}
+.lead h1{max-width:18ch;font-weight:400}
+.lead h1 span{display:block;font:600 20px/1.4 Space,Arial;letter-spacing:0;margin-top:14px}
+.location{margin:12px 0 25px}
+.focus{order:-1;color:#9eece1;font:700 13px/1.4 Space,Arial;text-transform:uppercase;letter-spacing:.12em;margin-bottom:18px}
+.action{display:inline-block;padding:11px 17px;border-radius:6px;font:700 15px/1.35 Space,Arial;text-decoration:none;border:1px solid var(--link);transition:box-shadow .2s,background .2s}
+.action:first-child,.action:hover{color:white;background:var(--link)}
+.action:hover{box-shadow:0 4px 10px #0003}
+.lead .action{color:white;border-color:#fff9;background:#0e2c46bb}
+.lead .action:first-child,.lead .action:hover{background:#99ebde;color:#0e2c46;border-color:#99ebde}
+.overview{margin-top:50px;display:grid;grid-template-columns:1.05fr 1fr;gap:6%}
+h2,caption{font:600 30px/1.25 Georgia,serif;letter-spacing:-.025em}
+.news{padding-left:18px;border-left:3px solid #008689;margin:30px 0 0}
+.news h2{font:700 17px Space,Arial;color:var(--link)}
+.news p{margin:5px 0 0}
+.front .dates,.people section,.inner table,.chapters{border-radius:12px;background:#fff;box-shadow:0 4px 25px #112d4510;border:1px solid #dbe6eb}
+.front .dates,.people section{padding:26px 30px}
+.dates h2 a::after{color:var(--link)}
+table{font-size:15px;line-height:1.45}
+.front table{margin-top:10px}
+tr:last-child>*{border:0}
+td{color:#455c6b}
+.inner th,.inner td{padding:16px 22px}
+caption{margin:32px 0 15px;font-size:24px}
+.crumb{font-size:14px;margin-bottom:28px;color:#526779}
+.page-heading p{font-size:20px;max-width:65ch;margin-bottom:32px}
+.people{display:grid;grid-template-columns:repeat(2,1fr);gap:25px}
+.people h2{font:700 15px/1.35 Space,Arial;letter-spacing:.055em;text-transform:uppercase;color:var(--link);margin-bottom:24px}
+h3{font:600 28px Georgia}
+.pending{color:#536978;font-style:italic}
+.chapters{margin-top:28px;padding:0 30px}
+.chapters section{padding:28px 0}
+.chapters section+section{border-top:1px solid var(--rule)}
+.chapters h2{font-size:25px}
+.chapters p{max-width:76ch}
+.inner .city,.chapters img{border-radius:12px;overflow:hidden}
+.inner .related{margin-top:38px}
+.bottom{padding-block:30px}
+footer a{color:#b5ece5}
+.credit{color:#d4e4ec}
+@media(max-width:900px){.overview{grid-template-columns:1fr;gap:28px}#nav{gap:25px}}
+@media(max-width:800px){
+ .bar{min-height:84px;padding:10px 0}
+ .brand img{width:46px}
+ .brand{gap:8px}
+ .brand strong{font-size:23px}
+ .brand small{font-size:12px;max-width:200px}
+ .mast-info{display:none}
+ nav{padding:0 6%}
+ main{margin-block:26px 44px}
+ .lead-text{padding:32px 6%}
+ .lead .city{inset:0}
+ .lead::before{background:linear-gradient(100deg,#0e2c46f2,#0e2c468f)}
+ .lead h1{font-size:clamp(31px,7.6vw,44px)}
+ .lead h1 span{font-size:16px}
+ .lead .related{gap:8px}
+ .action{padding:10px 12px;font-size:14px}
+ .overview{margin-top:32px}
+ .people{grid-template-columns:1fr}
+ .front .dates,.people section{padding:20px}
+ .chapters{padding:0 20px}
+ .chapters section{padding:20px 0}
+ .inner td,.inner th{padding:14px}
+ .page-heading p{font-size:17px}
+ .crumb{margin-bottom:20px}
+}
+@media(max-width:600px){
+ .lead .city img{object-position:8% center}
+ .lead::before{background:linear-gradient(90deg,#0e2c46ed,#0e2c4699 70%,#0e2c4630)}
+}
