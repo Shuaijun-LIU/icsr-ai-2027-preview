@@ -1,0 +1,50 @@
+/*
+Theme Name: ICSR Guangzhou · 2027 layout
+Description: Guangzhou conference theme. Requires the ICSR Conference plugin.
+Version: 1.0.0
+Requires PHP: 8.1
+License: GPL-2.0-or-later
+*/
+.layout-2027{--bg:#fff;--ink:#091621;--link:#006581;--ring:#ce591f;--rule:#c4d9df;--max:750px;--menu:#fff;--nav:#092845;--hover:#e6f4f4;font:20px/1.6 "PT Sans","Helvetica Neue",Arial,sans-serif}
+.edition-banner{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(300px,26.8vw,450px);padding:38px 10%}
+.edition-banner .city,.edition-banner:before{position:absolute;inset:0;z-index:-2;max-width:none}
+.edition-banner .city img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.edition-banner:before{content:"";z-index:-1;background:repeating-linear-gradient(45deg,#ffffff42 0 1px,transparent 1px 3px),linear-gradient(90deg,#ecf7ff8f,#e1f7ff85 60%,#fff3)}
+.mast .edition-brand{display:flex;align-items:center;gap:6vw;font-weight:700;color:#052445;line-height:1.28;font-size:clamp(24px,2.5vw,40px);text-shadow:1px 1px white,-1px -1px white,-1px 1px white,1px -1px white}
+.edition-brand img{width:clamp(124px,14vw,210px)}
+.edition-brand strong{font-size:1.45em;display:block}
+.edition-brand span{display:block}
+nav{background:#002a56;border-block:3px solid #248f96;color:#fff}
+#nav{width:min(94%,1020px);justify-content:center;gap:clamp(20px,2.3vw,35px);font-size:clamp(16px,1.4vw,20px);font-weight:700}
+#nav>li{height:52px}
+#nav>li>a+button{padding:10px 0 10px 10px}
+#nav>li:hover,#nav>li.active{color:#6ed4ce}
+main{padding:55px 0 75px}
+.lead-text{display:flex;flex-direction:column}
+.lead .location,.lead h1 span{display:none}
+.focus,.crumb{order:-1;color:#006e8a;margin-bottom:14px;font-weight:700}
+h1{font-size:clamp(35px,2.8vw,44px);color:#051e35;line-height:1.25}
+.related,.actions{gap:24px;margin:22px 0 10px;font-size:.91em;font-weight:700}
+.action::after{content:none}
+.overview{margin-top:34px}
+.overview>div>p,.page-heading p{font-size:1.25em;line-height:1.4;margin:18px 0}
+h2,caption{color:#0b2845;font-size:1.5em;margin:32px 0 14px}
+h3{font-size:1.16em}
+th,td{font-size:.9em}
+.people section,.chapters section{margin-top:32px;border-top:1px solid var(--rule)}
+.person{margin-block:20px}
+.pending{color:#566677}
+footer{background:#002a56;color:white;font-size:16px}
+footer a{color:#bfe9ee}
+.bottom{padding:28px 0}
+@media(max-width:800px){
+ .layout-2027{font-size:18px}
+ nav{position:absolute;right:4%;top:16px;padding:0 20px;border:none;border-radius:5px}
+ body.layout-2027 #nav{left:auto;right:0;width:min(360px,92vw);max-height:70vh}
+ .edition-banner{padding:16px 4% 26px}
+ .mast .edition-brand{display:block;font-size:clamp(22px,6vw,31px)}
+ .edition-brand img{width:110px;margin-bottom:20px}
+ .edition-brand strong{font-size:1.35em}
+ main{width:92%;padding-block:48px}
+ .related{gap:6px 15px}
+}
