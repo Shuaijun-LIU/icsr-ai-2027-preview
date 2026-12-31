@@ -4,46 +4,156 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Design review · ICSR + AI 2027</title>
+<title>Website previews · ICSR + AI 2027</title>
 <link rel="icon" href="classic/assets/mark.svg">
 <style>
-@font-face{font-family:Space;src:url(classic/assets/space.woff2) format('woff2');font-weight:300 700}
+@font-face{font-family:Space;src:url(classic/assets/space.woff2) format('woff2');font-weight:300 700;font-display:swap}
 *{box-sizing:border-box}
-body{background:#f4f5f2;color:#192932;font:17px/1.5 Space,Arial,sans-serif;margin:0}
-main{margin:auto;width:min(92%,1550px)}
-header,.chooser,a span,footer,.title{display:flex;justify-content:space-between;align-items:center;gap:12px}
-header{padding:24px 0;border-bottom:1px solid #aab3b6}
-header strong{font-size:22px;letter-spacing:-.04em}
-header span,footer{font-size:15px;color:#455966}
-.title{padding:clamp(30px,5vw,82px) 0 32px;align-items:end;flex-wrap:wrap}
-h1{font-size:clamp(36px,5.2vw,82px);line-height:1;margin:0;letter-spacing:-.06em}
-.chooser{font-size:16px;font-weight:600}
-select{background:white;color:#192932;border:1px solid #81919a;border-radius:7px;padding:11px 24px 11px 12px;font:inherit}
-section{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,28px)}
-a{display:block;color:inherit;text-decoration:none;background:white;border-radius:12px;overflow:hidden;box-shadow:0 4px 15px #20303a0f;border:1px solid #d4dce0}
-a:hover,a:focus-visible{outline:3px solid #13776e;outline-offset:3px}
-a span{padding:16px 20px;font-size:clamp(18px,1.6vw,26px);font-weight:700;letter-spacing:-.035em}
-a img{display:block;width:100%;aspect-ratio:1.6;border-bottom:1px solid #e1e4e7}
-footer{margin:32px 0;padding-top:20px;border-top:1px solid #aab3b6}
-@media(max-width:800px){section{grid-template-columns:1fr;gap:24px}header span{font-size:13px}header strong{font-size:18px}.title,.chooser,footer{align-items:start;flex-direction:column}.chooser{gap:6px;width:100%}select{width:100%}}
-</style></head>
-<body><main>
-<header><strong>ICSR + AI 2027</strong><span>Guangzhou, China</span></header>
-<div class="title"><h1>Design review</h1><label class="chooser">Compare a page<select id="route"><option value="home">Home</option><option value="about">About</option><option value="committee">Committee</option><option value="important-dates">Important Dates</option><option value="venue">Venue</option><option value="contact">Contact</option><option value="sponsorship">Sponsorship</option><option value="call-for-papers">Call for Papers</option><option value="submission">Submission</option><option value="registration">Registration</option><option value="programme">Programme</option><option value="speakers">Speakers</option><option value="proceedings">Proceedings</option><option value="media">Media</option></select></label></div>
-<section aria-label="Website previews"><a data-design="classic" href="classic/index.html"><img alt="" src="classic/shots/home.jpg"><span>A · Classic<b aria-hidden="true">↗</b></span></a><a data-design="enhanced" href="enhanced/index.html"><img alt="" src="enhanced/shots/home.jpg"><span>B · Enhanced<b aria-hidden="true">↗</b></span></a><a data-design="reimagined" href="reimagined/index.html"><img alt="" src="reimagined/shots/home.jpg"><span>C · Reimagined<b aria-hidden="true">↗</b></span></a></section>
-<footer><span>Select a design to explore it. Use A, B or C to switch designs on the same page.</span><span>Preview only · No submissions or payments</span></footer>
-</main><script>
+body{margin:0;background:#f6f7f4;color:#102c3c;font:16px/1.45 Space,Arial,sans-serif}
+main{width:min(90%,1180px);margin-inline:auto}
+header,.title,.caption,.brand,.chooser,.subhead,footer,.archive{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:20px 0;border-bottom:1px solid #c8d4d3}
+.brand{font-size:23px;letter-spacing:-.04em;gap:10px}
+.brand img{width:45px}
+header>span,.chooser,.subhead span,footer{font-size:14px;color:#435e68}
+header>span{display:flex;align-items:center;gap:7px}
+.title{margin:36px 0 26px;align-items:flex-end;flex-wrap:wrap}
+h1,h2,p{margin:0}
+h1{font-size:clamp(34px,4.5vw,60px);letter-spacing:-.06em;line-height:1.06;font-weight:650}
+.chooser{font-weight:600;gap:10px;padding-bottom:3px}
+select{font:600 16px Space,Arial,sans-serif;padding:11px 16px;background:#fff;color:inherit;border:1px solid #adbdbd;border-radius:8px}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+a{color:inherit;text-decoration:none}
+a:focus-visible,select:focus-visible{outline:3px solid #007669;outline-offset:4px}
+.panel{border:1px solid #cfdbd9;border-radius:16px;overflow:hidden;background:white;display:flex;flex-direction:column}
+.panel h2{font-size:clamp(20px,2vw,26px);line-height:1.15;letter-spacing:-.04em}
+.panel p{font-size:14px;color:#526772;margin-top:6px}
+.caption{padding:20px 22px;flex:1}
+.frame{position:relative;aspect-ratio:1.78;display:grid;place-items:center;overflow:hidden}
+.frame>img,.frame>svg{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:top}
+.live .frame{background:#0f0f0f}
+.live:hover{border-color:#0a776e;box-shadow:0 6px 20px #0c474916}
+.arrow{background:#114e50;color:white;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;flex-shrink:0}
+.arrow svg{transition:transform .15s}
+.live:hover .arrow svg{transform:translate(2px,-2px)}
+.future .frame{background:#e4eeed}
+.badge{font-size:13px;font-weight:600;color:#345b60;white-space:nowrap;padding:7px 12px;background:#e4efee;border-radius:20px}
+.directory{margin-top:36px}
+.subhead{margin-bottom:14px}
+.subhead h2{font-size:24px;letter-spacing:-.04em}
+.pages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:25px}
+.pages a{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #c8d4d3;font-weight:500;font-size:15px;padding:13px 3px}
+.pages svg{color:#58767b;flex-shrink:0}
+.pages a:hover,.pages a[aria-current]{color:#00695f;text-decoration:underline;text-underline-offset:4px}
+.pages a:hover svg{color:#00695f}
+footer{border-top:1px solid #c8d4d3;margin:30px 0;padding:20px 0;flex-wrap:wrap}
+.archive a{text-decoration:underline;text-underline-offset:4px;color:#153d48;font-weight:600}
+.archive a:hover{color:#007065}
+@media(max-width:960px){
+ main{width:92%}.columns{gap:16px}.caption{padding:16px}.pages{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:18px}
+}
+@media(max-width:740px){
+ .columns{grid-template-columns:1fr}.title{margin:24px 0 16px}.chooser{width:100%}
+ select{padding:10px 12px}.brand{font-size:18px;gap:6px}.brand img{width:32px}header>span{font-size:12px}
+ header{padding:15px 0}.pages{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:15px}
+ .pages a{font-size:14px}.caption{gap:8px}.panel p{font-size:13px}.directory{margin-top:25px}
+ .badge{font-size:12px;padding:6px 10px}.subhead h2{font-size:21px}.subhead span{font-size:13px}
+ footer,.archive{font-size:13px;gap:10px;flex-wrap:wrap}
+}
+@media(max-width:375px){.pages a{font-size:13px}.pages svg,header>span svg{display:none}.caption{padding:14px}.brand{font-size:16px}.badge{white-space:normal;text-align:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<strong class="brand"><img alt="" src="classic/assets/mark.svg">ICSR + AI 2027</strong>
+<span><svg aria-hidden="true" width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 7Q14 11 8 17 2 11 2 7a6 6 0 1 1 12 0Z"/><circle cx="8" cy="7" r="2"/></svg>Guangzhou, China</span>
+</header>
+<div class="title">
+<h1>Website previews</h1>
+<label class="chooser">Preview page<select id="route"><option value="home">Home</option><option value="about">About</option><option value="committee">Committee</option><option value="important-dates">Important Dates</option><option value="venue">Venue</option><option value="contact">Contact</option><option value="sponsorship">Sponsorship</option><option value="call-for-papers">Call for Papers</option><option value="submission">Submission</option><option value="registration">Registration</option><option value="programme">Programme</option><option value="speakers">Speakers</option><option value="proceedings">Proceedings</option><option value="media">Media</option></select></label>
+</div>
+<div class="columns">
+<a data-design="classic" href="classic/index.html" class="panel live">
+<div class="frame"><img src="classic/shots/home.jpg" alt=""></div>
+<div class="caption">
+<div><h2>Previous conference design</h2><p>2026 layout · <span id="selected" aria-live="polite">Home</span></p></div>
+<span class="arrow"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 18 18 4M5 4h13v13"/></svg></span>
+</div>
+</a>
+<section class="panel future" aria-labelledby="new-design">
+<div class="frame">
+<svg aria-hidden="true" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" fill="none">
+<defs>
+<pattern id="grid" patternUnits="userSpaceOnUse" width="20" height="20"><path d="M20 0H0V20" stroke="#619591" opacity=".17"/></pattern>
+<pattern id="ribs" patternUnits="userSpaceOnUse" width="6" height="6"><path d="M0 0V6" stroke="#619b9c" opacity=".65" stroke-width="2"/></pattern>
+<pattern id="bands" patternUnits="userSpaceOnUse" width="6" height="6"><path d="M0 0H6" stroke="#679694" opacity=".6" stroke-width="2"/></pattern>
+</defs>
+<path fill="url(#grid)" d="M0 0h640v360H0z"/>
+<circle cx="348" cy="164" r="103" fill="#f5c186"/>
+<path d="M20 137h126m-87-11h48m-7 23h76m249-64h93m-56 12h84m-26 11h53" stroke="#fff" stroke-linecap="round" stroke-width="3"/>
+<path d="M0 229h42v-31h20v20h27v-8h30v-32h18v45h19v-19h23v-15h53v33h40v-12h14v-9h36v10h20v-19h16v-23h20v56h47v-34h60v-15h38v13h19v-21h23v20h14v35h31v-18h40v60H0Z" fill="#bad6d3"/>
+<g fill="#dbebea" stroke="#478381" stroke-linejoin="round" stroke-width="1.6">
+<path d="M0 247h25v-36l23-8v43h28v-60l20-4v66h63v-22h30v25h88v-25h19v31h105v-51h22v44h22v-69h28v65h15v-30h28v36h76v-49l19 6v39h29v19H0Z"/>
+<path d="M348 261V155l7-12 32-9 4 8v119Z"/>
+<path d="M355 143v118m32-127v127M454 254V104l11-4 19 8v145Z"/>
+<path d="M465 100v155m65 3-5-95 21-6 10 7-4 95Z"/>
+<path d="M130 258v-91l10-7h19v99m-18-98v99"/>
+<path d="M248 260h62l-6-8-20-13-24 7Z"/>
+</g>
+<path d="M359 151h26v103h-26ZM529 168h17v84h-17ZM144 164h12v91h-12Z" fill="url(#ribs)"/>
+<path d="M468 111h13v142h-13Z" fill="url(#bands)"/>
+<g stroke="#185f64" stroke-width="1.7" stroke-linejoin="round">
+<path d="M227 46v45m-4-25h8m-10 9h12m-9 0v16m6-16v16"/>
+<path d="M210 90h34q-24 68 15 175h-64q39-107 15-175Z" fill="#e0efed"/>
+<path d="M210 90q30 81 49 175m-15-175q-30 81-49 175m21-175q24 105 31 175m-9-175q-24 105-31 175m15-175 12 175m-2-175-12 175" stroke-width="1.1"/>
+<path d="M211 96h32m-30 6h28m-26 10h24m-23 11h22m-21 12h20m-20 14h20m-21 14h22m-23 14h24m-26 15h28m-31 16h34m-38 16h42m-47 20h52" stroke-width="1"/>
+<path d="M0 266h640"/>
+</g>
+<path d="M0 267h640v93H0Z" fill="#cde3e0"/>
+<g stroke="#83b3b1" stroke-width="2" stroke-linecap="round">
+<path d="M42 283h88m-47 11h81m20-18h85m-60 10h37m-50 12h47m-24 10h52m-50 13h16m113-44h57m-48 10h30m-19 12h42m42-16h49m-38 12h17m-6 10h28m33-22h89M85 325h72m241-9h45m72 12h42"/>
+</g>
+<path d="M44 308h100m150-20h43m-63 27h64m106 14h26m34-24h93" stroke="#edf6f2" stroke-width="3" stroke-linecap="round"/>
+</svg>
+</div>
+<div class="caption">
+<div><h2 id="new-design">Guangzhou 2027</h2><p>New conference design</p></div>
+<span class="badge">Coming soon</span>
+</div>
+</section>
+</div>
+<nav class="directory" aria-labelledby="directory">
+<div class="subhead"><h2 id="directory">Page directory</h2><span>Previous design</span></div>
+<div class="pages"><a data-page="home" href="classic/index.html">Home<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="about" href="classic/about/index.html">About<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="committee" href="classic/committee/index.html">Committee<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="important-dates" href="classic/important-dates/index.html">Important Dates<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="venue" href="classic/venue/index.html">Venue<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="contact" href="classic/contact/index.html">Contact<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="sponsorship" href="classic/sponsorship/index.html">Sponsorship<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="call-for-papers" href="classic/call-for-papers/index.html">Call for Papers<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="submission" href="classic/submission/index.html">Submission<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="registration" href="classic/registration/index.html">Registration<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="programme" href="classic/programme/index.html">Programme<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="speakers" href="classic/speakers/index.html">Speakers<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="proceedings" href="classic/proceedings/index.html">Proceedings<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a><a data-page="media" href="classic/media/index.html">Media<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 12 12 2M3 2h9v9"/></svg></a></div>
+</nav>
+<footer>
+<div class="archive"><span>Earlier studies</span><a data-design="enhanced" href="enhanced/index.html">B · Enhanced</a><a data-design="reimagined" href="reimagined/index.html">C · Reimagined</a></div>
+<span>Preview only · No submissions or payments</span>
+</footer>
+</main>
+<script>
 const select=document.querySelector('#route');
 function update(){
  const slug=location.hash.slice(1);
  select.value=[...select.options].some(o=>o.value===slug)?slug:'home';
+ document.querySelector('#selected').textContent=select.selectedOptions[0].text;
  document.querySelectorAll('[data-design]').forEach(card=>{
   const name=card.dataset.design;
   card.href=name+'/'+(select.value==='home'?'':select.value+'/')+'index.html';
-  card.querySelector('img').src=name+'/shots/'+select.value+'.jpg';
+  const img=card.querySelector('img');
+  if(img) img.src=name+'/shots/'+select.value+'.jpg';
+ });
+ document.querySelectorAll('[data-page]').forEach(link=>{
+  if(link.dataset.page===select.value)link.setAttribute('aria-current','true');
+  else link.removeAttribute('aria-current');
  });
 }
 select.onchange=()=>location.hash=select.value;
 addEventListener('hashchange',update);
+addEventListener('pageshow',update);
 update();
-</script></body></html>
+</script>
+</body>
+</html>
