@@ -1,0 +1,74 @@
+/*
+Theme Name: ICSR Guangzhou · Pearl River
+Description: Guangzhou conference theme. Requires the ICSR Conference plugin.
+Version: 1.0.0
+Requires PHP: 8.1
+License: GPL-2.0-or-later
+*/
+@font-face{font-family:Newsreader;src:url("newsreader-latin-400-normal.woff2") format("woff2");font-display:swap}
+@font-face{font-family:Newsreader;src:url("newsreader-latin-400-italic.woff2") format("woff2");font-style:italic;font-display:swap}
+.pearl-river{--bg:#fbfaf5;--ink:#202a28;--link:#8d3026;--muted:#555f5b;--rule:#c5c7bd;--hover:#f0ece2;--serif:Newsreader,Georgia,serif;--max:1420px}
+.mast{border-bottom:1px solid var(--ink)}
+.brand strong{font:400 clamp(23px,2.1vw,32px)/1 var(--serif);letter-spacing:-.055em;padding-top:.17em}
+.brand img{width:48px}
+#nav>li.active>:is(a,button){color:var(--link);text-decoration:none}
+h1,h2,caption,.person h3{font:400 clamp(32px,2.75vw,46px)/1.09 var(--serif);letter-spacing:-.04em}
+.lead-text{padding:clamp(48px,5.1vw,80px) 0 32px;display:grid;grid-template-columns:72% 28%;grid-template-rows:auto 1fr auto;align-items:start}
+.focus,.crumb,.people h2,.news h2{font:600 13px/1.35 var(--sans);letter-spacing:.105em;color:var(--link);text-transform:uppercase}
+.focus{grid-column:1;grid-row:1;margin-bottom:24px}
+.lead h1{grid-column:1;grid-row:2/4;font-size:clamp(49px,5.9vw,95px);line-height:1.01;letter-spacing:-.047em;text-wrap:initial}
+.lead em{color:var(--link);letter-spacing:-.047em;white-space:nowrap}
+.location{grid-column:2;grid-row:2;align-self:start}
+.location b{font:400 clamp(23px,2.14vw,34px)/1.1 var(--serif);letter-spacing:-.04em}
+.location span{font-size:15px;color:var(--muted);margin-top:5px}
+.lead .related{grid-column:2;grid-row:3;gap:7px 16px;padding-bottom:16px}
+.lead .action{font-size:clamp(13px,1.04vw,16px);min-height:32px}
+.action{font-weight:550;text-decoration-thickness:1px}
+.action:hover,.crumb a:hover{color:var(--ink)}
+.lead .city{width:100%;border-block:1px solid var(--ink);padding-block:5px}
+.lead .city img{width:100%;height:clamp(265px,26.5vw,440px);object-fit:cover;object-position:50% 30%}
+.overview{padding-block:52px 82px;gap:10%}
+.overview>div>p,.page-heading p{font-family:var(--serif);font-size:clamp(24px,2vw,32px);line-height:1.36;letter-spacing:-.02em}
+.news{border-top:1px solid var(--rule);padding-top:25px}
+.dates h2{padding-bottom:13px;margin:0;border-bottom:1px solid var(--ink)}
+.dates td{font-family:var(--serif);font-size:1.08em;font-style:italic}
+.inner main{max-width:1200px}
+.inner .page-heading p{max-width:46ch}
+.chapters section,.people section{display:grid;grid-template-columns:32% 1fr;column-gap:6%;padding-block:38px}
+.chapters section div,.people section>:not(h2){grid-column:2}
+.chapters div p,.people section>:nth-child(2){margin:0}
+.people h2{padding-top:6px}
+.person h3{font-size:clamp(30px,2.6vw,42px)}
+.person img{border-radius:0}
+.inner .dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:40px 6%}
+.inner .dates table:first-child{grid-column:1/-1}
+.inner .dates table{margin:0}
+.inner .related{border-top:1px solid var(--ink);padding-top:18px}
+footer{background:#eeeae0}
+.bottom{border-top:1px solid var(--ink)}
+@media(max-width:1180px) and (min-width:801px){
+ .lead .related{grid-column:1/-1;grid-row:4;gap:22px;padding:0;margin-top:14px}
+ .lead .action{font-size:15px}
+ .location{grid-row:2/4;align-self:center}
+ .brand img{width:37px}
+ .brand strong{font-size:22px}
+}
+@media(max-width:800px){
+ .brand img{width:38px}
+ .lead-text{display:flex;flex-direction:column;padding:38px 0 18px}
+ .focus{order:-1;margin-bottom:16px;font-size:11px}
+ .lead h1{font-size:8.55vw;line-height:1.09;letter-spacing:-.052em}
+ .location{margin-top:23px;display:flex;gap:3px 16px;align-items:center;flex-wrap:wrap}
+ .location b{font-size:22px}
+ .location span{margin:0;font-size:14px}
+ .lead .related{margin-top:10px;padding:0;gap:0 clamp(12px,4vw,22px)}
+ .lead .action{min-height:44px;font-size:clamp(13px,3.75vw,16px)}
+ .lead .city img{height:clamp(210px,51vw,340px);object-position:40% 46%}
+ .overview{padding:34px 0 45px}
+ .overview>div>p,.page-heading p{font-size:23px}
+ .chapters section,.people section,.inner .dates{display:block}
+ .chapters section,.people section{padding-block:24px}
+ .chapters div p,.people section>:nth-child(2){margin-top:15px}
+ .inner .dates table+table{margin-top:34px}
+ .dates td{font-size:16px}
+}

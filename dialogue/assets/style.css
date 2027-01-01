@@ -1,0 +1,101 @@
+/*
+Theme Name: ICSR Guangzhou · Dialogue
+Description: Guangzhou conference theme. Requires the ICSR Conference plugin.
+Version: 1.0.0
+Requires PHP: 8.1
+License: GPL-2.0-or-later
+*/
+.dialogue{--blue:#2035ad;--bg:#fcfaf2;--ink:#101e56;--link:#1d37b5;--muted:#4a5371;--rule:#b7b9cb;--hover:#e3e7ff;--apricot:#ffba67;--cream:#fff7dd;--max:1500px}
+.mast{min-height:100px;color:var(--cream);background:var(--blue)}
+/* The menu can extend outside the masthead. */
+.mast{width:100%;padding-inline:max(5.5vw,(100% - 1500px)/2)}
+.brand img{width:56px}
+.brand small{display:block;font-size:16px;font-weight:600;line-height:1.18;max-width:24ch;letter-spacing:-.03em}
+.brand strong{display:none}
+#nav>li.active>:is(a,button){color:var(--apricot);text-decoration:none}
+#nav ul{border:0}
+.front main,.inner main{width:100%;padding:0}
+.lead{background:var(--blue);display:grid;grid-template-columns:46% 54%;color:var(--cream);padding:0 max(5.5vw,(100% - 1500px)/2);isolation:isolate;overflow:hidden}
+.lead-text{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:clamp(32px,4.7vw,80px) clamp(38px,5vw,88px);z-index:1}
+.lead h1{font:700 clamp(78px,9.45vw,160px)/.9 var(--sans);letter-spacing:-.046em;white-space:nowrap;margin-left:-.045em}
+.lead h1 span{display:block;color:var(--apricot)}
+.focus{order:-1;margin-bottom:28px;font-size:clamp(17px,1.4vw,22px);letter-spacing:-.025em}
+.location{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 21px;font-size:clamp(16px,1.33vw,22px)}
+.location span{border-left:1px solid #fcfaf27a;padding-left:21px}
+.location b{font-weight:600}
+.artwork{align-self:end;width:107%;margin-left:-3%}
+.artwork img{width:100%}
+.lead .related{gap:4px 24px;margin-top:22px}
+.lead .action{color:var(--cream);text-decoration-thickness:1px;text-underline-offset:6px}
+.lead .action:hover{color:var(--apricot)}
+.overview,.inner main>*:not(.page-heading){width:var(--width);margin-inline:auto}
+.overview{grid-template-columns:1fr 1fr;gap:8%}
+.overview h2,.chapters h2,.people h2,caption{font-weight:650;font-size:clamp(30px,3.05vw,50px);letter-spacing:-.06em}
+.overview .news{border-inline-start:5px solid #f28750;padding-left:20px}
+.news h2{font-size:22px}
+.dates table{border-top:3px solid var(--ink)}
+.dates th{font-weight:600}
+.dates td{color:var(--link)}
+.page-heading{padding:44px max(5.5vw,(100% - 1500px)/2) 64px;background:var(--blue);color:var(--cream);display:flex;align-items:center;justify-content:space-between;gap:4vw}
+.page-heading:after{content:"";display:block;width:clamp(180px,19vw,302px);aspect-ratio:64/52;background:url("symbol.svg") center/contain no-repeat;flex:none;transform:rotate(-9deg)}
+.crumb,.crumb a,.crumb span{color:var(--cream)}
+.inner .page-heading h1{color:var(--apricot);font-weight:700;letter-spacing:-.063em}
+.inner .page-heading p{max-width:52ch}
+.inner main{padding-bottom:72px}
+.people,.inner .dates{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.people section{border-top:3px solid var(--ink)}
+.people h2,.chapters h2{font-size:clamp(24px,2.5vw,39px)}
+.person h3{font-size:clamp(24px,2vw,32px);color:var(--link)}
+.chapters section{display:grid;grid-template-columns:35% 1fr;gap:6%;border-width:2px}
+.chapters section:first-child{border-top:none}
+.chapters p{margin-top:0}
+.inner .dates table{margin:0;align-self:start}
+.inner .dates table:first-child{grid-column:1/-1}
+.inner .action{padding:10px 19px;background:var(--blue);color:var(--cream);text-decoration:none}
+.inner .action:hover{background:var(--ink)}
+footer{background:var(--ink);color:var(--cream)}
+@media(max-width:1150px){
+ .location{font-size:16px;gap:4px 12px}
+ .location span{padding-left:12px}
+ .lead .related{gap:0 16px}
+ .lead .action{font-size:14px}
+ .lead h1{font-size:9.55vw}
+ .artwork{width:114%;margin-left:-8%}
+}
+@media(max-width:960px){
+ .mast{padding-inline:4%;min-height:80px}
+ .brand small{font-size:14px}
+ .brand img{width:44px}
+ .lead{padding-inline:4%;grid-template-columns:47% 53%}
+ .artwork{width:118%;margin-left:-11%}
+ .location{display:block;margin-top:24px}
+ .location span{padding:0;border:none}
+ .lead .related{margin-top:12px}
+}
+@media(max-width:800px){
+ .mast{padding-inline:5%}
+ #nav>li.active>:is(a,button){color:var(--link)}
+ .lead{display:block;padding:0 5%}
+ .lead-text{padding-block:24px 0}
+ .lead h1{font-size:clamp(52px,11.8vw,94px)}
+ .lead h1 span{display:inline}
+ .focus{margin-bottom:13px;font-size:16px}
+ .location{display:flex;gap:4px 10px;margin-top:22px;font-size:clamp(13px,3.75vw,17px)}
+ .location span{padding-left:10px;border-left:1px solid #fff7dd80}
+ .artwork{width:min(90vw,440px);margin:4px auto 0}
+ .lead .related{margin-top:8px;gap:2px 14px}
+ .lead .action{font-size:clamp(13px,3.7vw,16px)}
+ .page-heading{padding:22px 5% 34px}
+ .page-heading:after{display:none}
+ .inner main{padding-bottom:48px}
+ .people,.inner .dates,.chapters section{display:block}
+ .inner .dates table+table{margin-top:32px}
+ .inner .related{gap:10px}
+ .inner .action{padding:8px 12px}
+ .chapters section:first-child{padding-top:0}
+ .chapters p{margin-top:12px}
+}
+@media(max-width:445px){
+ .lead h1{font-size:11.7vw}
+ .brand small{font-size:13px}
+}

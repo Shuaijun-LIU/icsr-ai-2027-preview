@@ -19,20 +19,21 @@ a{background:#fff;border:1px solid var(--line);border-radius:10px;color:var(--in
 .columns{display:grid;grid-template-columns:repeat(3,1fr);column-gap:clamp(24px,3.4vw,48px)}
 section{min-width:0;text-align:center}
 h2{font-size:clamp(18px,1.55vw,21px);font-weight:600;letter-spacing:-.03em;margin-bottom:20px;line-height:1.25}
-a,.future p{display:flex;align-items:center;justify-content:center;min-height:56px;font-size:clamp(15px,1.25vw,17px);letter-spacing:-.01em}
+a{display:flex;align-items:center;justify-content:center;min-height:56px;font-size:clamp(15px,1.25vw,17px);letter-spacing:-.01em}
 a+a{margin-top:12px}
 .adapted a{background:#e4f3ed;border-color:#c1ded3;color:#005e53}
 a:hover{border-color:var(--accent);background:#f2f8f5}
 .adapted a:hover{background:#d2ebe1}
 a:active,.adapted a:active{background:var(--accent);color:#fff}
 a:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.future p{color:var(--muted);font-weight:450}
+.designs a{background:#135d50;border-color:#135d50;color:white}
+.designs a:hover,.designs a:active{background:#0a453d;border-color:#0a453d}
 @media(max-width:880px){
  main{width:91vw;margin-top:14vh}
  .columns{grid-template-columns:1fr 1fr;row-gap:40px}
- .future{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between}
- .future h2{margin:0}
- .future p{min-height:0}
+ .designs{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);column-gap:12px}
+ .designs h2{grid-column:1/-1}
+ .designs a+a{margin-top:0}
 }
 @media(max-width:610px){
  main{width:88vw;margin:40px auto}
@@ -41,8 +42,8 @@ a:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-off
  h2{font-size:18px;margin-bottom:12px}
  a{min-height:48px;font-size:16px}
  a+a{margin-top:9px}
- .future{justify-content:center;gap:16px}
- .future p{font-size:15px}
+ .designs{display:block}
+ .designs a+a{margin-top:9px}
 }
 </style>
 </head>
@@ -52,7 +53,7 @@ a:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-off
 <div class="columns">
 <section class="originals"><h2>Original websites</h2><a href="https://icsr2025.eu/" target="_blank" rel="noopener noreferrer">AI · Naples · 2025</a><a href="https://icsr2026.uk/" target="_blank" rel="noopener noreferrer">Art · London · 2026</a><a href="https://icsr2027.org/" target="_blank" rel="noopener noreferrer">Health · Potsdam · 2027</a></section>
 <section class="adapted"><h2>Guangzhou previews</h2><a data-design="layout-2025" href="layout-2025/index.html">Naples 2025 template</a><a data-design="classic" href="classic/index.html">London 2026 template</a><a data-design="layout-2027" href="layout-2027/index.html">Potsdam 2027 template</a></section>
-<section class="future"><h2>New design</h2><p>Coming soon</p></section>
+<section class="designs"><h2>New designs</h2><a data-design="pearl-river" href="pearl-river/index.html">Pearl River</a><a data-design="dialogue" href="dialogue/index.html">Dialogue</a><a data-design="canton" href="canton/index.html">Canton</a></section>
 </div>
 </main>
 <script>

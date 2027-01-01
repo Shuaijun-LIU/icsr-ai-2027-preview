@@ -1,0 +1,107 @@
+/*
+Theme Name: ICSR Guangzhou · Canton
+Description: Guangzhou conference theme. Requires the ICSR Conference plugin.
+Version: 1.0.0
+Requires PHP: 8.1
+License: GPL-2.0-or-later
+*/
+@font-face{font-family:Plex;src:url("ibm-plex-sans-condensed-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+.canton{--ink:#123e34;--bg:#f8f8ed;--link:#164f40;--muted:#47665e;--rule:#afbfaf;--hover:#dae8d9;--pale:#ebefdf;--red:#a5361c;--side:clamp(210px,18vw,294px);--gutter:clamp(36px,4.15vw,88px);--condensed:Plex,"Arial Narrow",sans-serif}
+.canton #conference{display:grid;grid-template-columns:var(--side) minmax(0,1fr);grid-template-rows:1fr auto;max-width:1960px;margin:auto}
+.mast{margin:0;width:auto;align-self:stretch;grid-row:1/3;display:block;padding:42px 12% 55px;border-right:1px solid var(--ink)}
+main,.bottom{width:auto;margin:0}
+.mast .brand{flex-direction:column;align-items:start;gap:18px}
+.brand img{width:67px;max-height:none}
+.brand strong{font:600 clamp(22px,1.88vw,31px)/1.2 var(--condensed);letter-spacing:-.033em}
+.mast nav{margin-top:52px}
+#nav{display:block;font:550 clamp(15px,1.16vw,20px)/1.4 var(--sans)}
+#nav>li{border-top:1px solid var(--rule)}
+#nav>li:last-child{border-bottom:1px solid var(--rule)}
+#nav>li>:is(a,button){min-height:56px;width:100%}
+#nav>li.active>:is(a,button){color:var(--red);text-decoration:none}
+#nav>li.active>:is(a,button):before{content:"";width:7px;height:7px;background:currentColor;margin-right:10px}
+#nav ul{top:-1px;left:100%;min-width:224px;border:1px solid var(--ink)}
+#nav ul a{font-size:16px}
+.lead{container-type:inline-size;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center;border-bottom:1px solid var(--ink);background:var(--pale)}
+.lead-text{display:contents}
+.artwork,.lead h1,.focus{grid-row:1;grid-column:1/-1}
+.artwork{border-bottom:1px solid var(--ink)}
+.artwork img{width:100%}
+h1,h2,h3,caption{font-family:var(--condensed);font-weight:600;letter-spacing:-.035em}
+.lead h1,.focus{align-self:start;position:relative;margin-left:5.4cqw}
+.lead h1{font-size:6.55cqw;line-height:.99;text-transform:uppercase;margin-top:9.1cqw;max-width:55cqw;text-wrap:initial}
+.focus,.crumb,.news h2{font:600 clamp(13px,1vw,16px)/1.35 var(--sans);text-transform:uppercase;letter-spacing:.07em;color:var(--red)}
+.focus{margin-top:4.7cqw;font-size:clamp(13px,1.42cqw,22px)}
+.location,.lead .related{grid-row:2;padding-block:26px}
+.location{padding-left:var(--gutter)}
+.location b{font:600 clamp(22px,2vw,32px)/1.15 var(--condensed);letter-spacing:-.025em}
+.location span{font-size:15px;margin-top:4px}
+.lead .related{padding-right:var(--gutter);gap:18px}
+.action:first-child{color:var(--red)}
+.action:hover{color:var(--red)}
+.overview{margin-inline:var(--gutter);grid-template-columns:1fr 1fr;gap:7%}
+h2,caption{font-size:clamp(31px,2.8vw,52px)}
+.overview>div>p{font-size:clamp(18px,1.48vw,23px)}
+.news{border-top:1px solid var(--rule);padding-top:26px}
+.dates h2{margin-bottom:20px}
+.dates tr{border-top:1px solid var(--rule)}
+.dates tr:first-child{border-color:var(--ink)}
+th,td{font-size:clamp(14px,1.14vw,18px)}
+.inner main{padding-top:0}
+.inner main>*{margin-inline:var(--gutter)}
+.inner .page-heading{margin:0;padding:48px var(--gutter);background:var(--pale);border-bottom:1px solid var(--ink)}
+.inner .page-heading h1{text-transform:uppercase;letter-spacing:-.025em;line-height:.99}
+.inner .page-heading p{max-width:55ch;line-height:1.45}
+.crumb a{color:inherit}
+.people section,.chapters section{display:grid;grid-template-columns:minmax(190px,35%) 1fr;column-gap:6%;border-color:var(--ink)}
+.people h2,.chapters h2{font-size:clamp(25px,2.2vw,40px)}
+.people section>:not(h2),.chapters section div{grid-column:2}
+.person img{border-radius:0}
+.people section>:nth-child(2),.chapters div p{margin:0}
+.person h3{color:var(--red)}
+caption{font-size:clamp(28px,2.5vw,44px)}
+.inner .dates td,.inner .dates th{font-size:17px}
+.inner .dates table+table{margin-top:44px}
+.inner .related{border-top:1px solid var(--ink);padding-top:20px}
+footer{background:var(--ink);color:var(--bg);padding-inline:var(--gutter)}
+@media(min-width:801px) and (max-width:1100px){
+ .canton{--side:188px;--gutter:28px}
+ .mast{padding:28px 20px}
+ .mast nav{margin-top:36px}
+ .lead .related{gap:14px}
+ .action{font-size:14px}
+ .overview{display:block}
+ .overview .dates{margin-top:36px}
+ .people section,.chapters section{display:block}
+ .people section>:nth-child(2),.chapters div p{margin-top:12px}
+}
+@media(max-width:800px){
+ .canton{--gutter:5vw}
+ .canton #conference{display:flex;overflow:clip}
+ .mast{display:flex;align-items:center;padding:0 5%;min-height:70px;border:0;border-bottom:1px solid var(--ink)}
+ .mast .brand{flex-direction:row;align-items:center;gap:10px}
+ .brand img{width:40px}
+ .brand strong{font-size:23px}
+ .mast nav{margin:0}
+ #nav ul{transform:none;top:auto;left:0;min-width:0;border:0}
+ .lead{grid-template-columns:1fr}
+ .focus{font-size:clamp(11px,2.25cqw,15px);margin-top:5.4cqw}
+ .lead h1{margin-top:10cqw}
+ .location{display:flex;align-items:center;gap:4px 18px;flex-wrap:wrap;padding:24px var(--gutter) 0}
+ .location span{margin:0;font-size:14px}
+ .lead .related{grid-row:3;padding:8px var(--gutter) 15px;gap:2px 14px}
+ .overview{padding-top:32px}
+ .inner .page-heading{padding:30px var(--gutter)}
+ .people section,.chapters section{display:block}
+ .people section>:nth-child(2),.chapters div p{margin-top:14px}
+ .inner .dates td,.inner .dates th{font-size:15px}
+}
+@media(max-width:560px){
+ .lead{grid-template-rows:auto auto auto auto auto}
+ .focus{margin-top:30px;font-size:12px}
+ .lead h1{grid-row:2;font-size:10.5cqw;max-width:88cqw;margin-block:13px 0}
+ .artwork{grid-row:3;position:relative;width:100%;overflow:hidden}
+ .artwork img{max-width:none;width:138%;margin-left:-38%;margin-top:-1px}
+ .location{grid-row:4;gap:8px 14px}
+ .lead .related{grid-row:5}
+}
