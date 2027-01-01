@@ -16,7 +16,6 @@ License: GPL-2.0-or-later
 nav{background:white;color:var(--ink);box-shadow:0 2px 10px #122e4612}
 #nav{gap:clamp(24px,4vw,66px);font-weight:600}
 #nav>li{height:56px;border-bottom:3px solid transparent}
-#nav>li>a+button{padding:12px 5px 12px 12px}
 #nav>li.active,#nav>li:hover{color:var(--link);border-color:#008689}
 #nav ul{border-top:3px solid #008689}
 main{margin-block:52px 80px}
@@ -42,7 +41,6 @@ h2,caption{font:600 30px/1.25 Georgia,serif;letter-spacing:-.025em}
 .news p{margin:5px 0 0}
 .front .dates,.people section,.inner table,.chapters{border-radius:12px;background:#fff;box-shadow:0 4px 25px #112d4510;border:1px solid #dbe6eb}
 .front .dates,.people section{padding:26px 30px}
-.dates h2 a::after{color:var(--link)}
 table{font-size:15px;line-height:1.45}
 .front table{margin-top:10px}
 tr:last-child>*{border:0}

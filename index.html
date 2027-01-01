@@ -10,29 +10,25 @@
 *{box-sizing:border-box}
 :root{--ink:#172b30;--muted:#51676b;--accent:#006c61;--line:#cfdbd7}
 body{margin:0;background:#fafbf8;color:var(--ink);font:16px/1.45 Space,Arial,sans-serif}
-main{width:min(1040px,88vw);margin:clamp(48px,15vh,170px) auto 60px}
-header{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:clamp(38px,5vw,64px)}
-h1,h2,p{margin:0}
-h1{font-size:clamp(40px,5vw,66px);font-weight:600;letter-spacing:-.048em;line-height:1.02}
-h1 span{color:var(--accent)}
-.kicker{font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
-label{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:12px}
-a,select{background:#fff;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-weight:550;text-align:center;cursor:pointer}
-select{-webkit-appearance:none;appearance:none;width:170px;min-height:44px;padding:8px;font:550 16px Space,Arial,sans-serif;text-align-last:center}
-.columns{display:grid;grid-template-columns:1fr 1fr .78fr;column-gap:clamp(24px,3.4vw,48px)}
+main{width:min(1040px,88vw);margin:clamp(54px,20vh,210px) auto 60px}
+h2,p{margin:0}
+label{display:flex;align-items:center;justify-content:center;gap:12px;font-size:15px;color:var(--muted);margin-bottom:clamp(24px,4vh,40px)}
+select{-webkit-appearance:none;appearance:none;field-sizing:content;min-width:54px;max-width:56vw;min-height:44px;padding:0 2px;border:0;background:transparent;color:var(--accent);font:550 16px Space,Arial,sans-serif;text-align:center;text-align-last:center;cursor:pointer;text-decoration:underline;text-underline-offset:5px}
+select:hover{color:var(--ink)}
+a{background:#fff;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-weight:550;text-align:center;cursor:pointer;text-decoration:none;padding:10px 12px}
+.columns{display:grid;grid-template-columns:repeat(3,1fr);column-gap:clamp(24px,3.4vw,48px)}
 section{min-width:0;text-align:center}
 h2{font-size:clamp(18px,1.55vw,21px);font-weight:600;letter-spacing:-.03em;margin-bottom:20px;line-height:1.25}
 a,.future p{display:flex;align-items:center;justify-content:center;min-height:56px;font-size:clamp(15px,1.25vw,17px);letter-spacing:-.01em}
-a{text-decoration:none;padding:10px 12px}
 a+a{margin-top:12px}
 .adapted a{background:#e4f3ed;border-color:#c1ded3;color:#005e53}
-a:hover,select:hover{border-color:var(--accent);background:#f2f8f5}
+a:hover{border-color:var(--accent);background:#f2f8f5}
 .adapted a:hover{background:#d2ebe1}
 a:active,.adapted a:active{background:var(--accent);color:#fff}
 a:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .future p{color:var(--muted);font-weight:450}
 @media(max-width:880px){
- main{width:91vw;margin-top:10vh}
+ main{width:91vw;margin-top:14vh}
  .columns{grid-template-columns:1fr 1fr;row-gap:40px}
  .future{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between}
  .future h2{margin:0}
@@ -40,11 +36,7 @@ a:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-off
 }
 @media(max-width:610px){
  main{width:88vw;margin:40px auto}
- header{display:block;margin-bottom:30px;text-align:center}
- h1{font-size:clamp(36px,10.6vw,54px)}
- .kicker{font-size:11px;margin-bottom:9px}
- label{margin-top:20px;justify-content:center}
- select{width:160px}
+ label{margin-bottom:22px}
  .columns{grid-template-columns:1fr;row-gap:30px}
  h2{font-size:18px;margin-bottom:12px}
  a{min-height:48px;font-size:16px}
@@ -55,11 +47,8 @@ a:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-off
 </style>
 </head>
 <body>
-<main>
-<header>
-<div><p class="kicker">Guangzhou · Website previews</p><h1>ICSR <span>+</span> AI 2027</h1></div>
+<main aria-label="Website previews">
 <label>Preview page<select id="route"><option value="home">Home</option><option value="about">About</option><option value="committee">Committee</option><option value="important-dates">Important Dates</option><option value="venue">Venue</option><option value="contact">Contact</option><option value="sponsorship">Sponsorship</option><option value="call-for-papers">Call for Papers</option><option value="submission">Submission</option><option value="registration">Registration</option><option value="programme">Programme</option><option value="speakers">Speakers</option><option value="proceedings">Proceedings</option><option value="media">Media</option></select></label>
-</header>
 <div class="columns">
 <section class="originals"><h2>Original websites</h2><a href="https://icsr2025.eu/" target="_blank" rel="noopener noreferrer">AI · Naples · 2025</a><a href="https://icsr2026.uk/" target="_blank" rel="noopener noreferrer">Art · London · 2026</a><a href="https://icsr2027.org/" target="_blank" rel="noopener noreferrer">Health · Potsdam · 2027</a></section>
 <section class="adapted"><h2>Guangzhou previews</h2><a data-design="layout-2025" href="layout-2025/index.html">Naples 2025 template</a><a data-design="classic" href="classic/index.html">London 2026 template</a><a data-design="layout-2027" href="layout-2027/index.html">Potsdam 2027 template</a></section>

@@ -8,26 +8,28 @@ License: GPL-2.0-or-later
 .layout-2027{--bg:#fff;--ink:#091621;--link:#006581;--ring:#ce591f;--rule:#c4d9df;--max:750px;--menu:#fff;--nav:#092845;--hover:#e6f4f4;font:20px/1.6 "PT Sans","Helvetica Neue",Arial,sans-serif}
 .edition-banner{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(300px,26.8vw,450px);padding:38px 10%}
 .edition-banner .city,.edition-banner:before{position:absolute;inset:0;z-index:-2;max-width:none}
-.edition-banner .city img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
-.edition-banner:before{content:"";z-index:-1;background:repeating-linear-gradient(45deg,#ffffff42 0 1px,transparent 1px 3px),linear-gradient(90deg,#ecf7ff8f,#e1f7ff85 60%,#fff3)}
-.mast .edition-brand{display:flex;align-items:center;gap:6vw;font-weight:700;color:#052445;line-height:1.28;font-size:clamp(24px,2.5vw,40px);text-shadow:1px 1px white,-1px -1px white,-1px 1px white,1px -1px white}
+.edition-banner .city img{width:100%;height:100%;object-fit:cover;object-position:50% 46%}
+.edition-banner:before{content:"";z-index:-1;background:linear-gradient(90deg,#e7f8ff9c 0%,#ebfaffab 50%,#edfbff40 100%)}
+.mast .edition-brand{display:flex;align-items:center;gap:clamp(32px,5vw,88px);font-weight:700;color:#052445;line-height:1.28;font-size:clamp(21px,2.05vw,36px);text-shadow:0 1px 2px #fff,0 0 16px #f6fdff}
 .edition-brand img{width:clamp(124px,14vw,210px)}
-.edition-brand strong{font-size:1.45em;display:block}
+.edition-brand strong{font-size:1.72em;line-height:1.15;display:block;margin-bottom:.14em}
 .edition-brand span{display:block}
 nav{background:#002a56;border-block:3px solid #248f96;color:#fff}
 #nav{width:min(94%,1020px);justify-content:center;gap:clamp(20px,2.3vw,35px);font-size:clamp(16px,1.4vw,20px);font-weight:700}
-#nav>li{height:52px}
-#nav>li>a+button{padding:10px 0 10px 10px}
-#nav>li:hover,#nav>li.active{color:#6ed4ce}
+#nav>li{height:54px}
+#nav>li:hover,#nav>li.active{color:#72d6d0}
 main{padding:55px 0 75px}
-.lead-text{display:flex;flex-direction:column}
-.lead .location,.lead h1 span{display:none}
 .focus,.crumb{order:-1;color:#006e8a;margin-bottom:14px;font-weight:700}
 h1{font-size:clamp(35px,2.8vw,44px);color:#051e35;line-height:1.25}
 .related,.actions{gap:24px;margin:22px 0 10px;font-size:.91em;font-weight:700}
-.action::after{content:none}
-.overview{margin-top:34px}
-.overview>div>p,.page-heading p{font-size:1.25em;line-height:1.4;margin:18px 0}
+.overview>div>p,.page-heading p{font-size:1.23em;line-height:1.46;margin:20px 0}
+.related{margin-block:15px 0}
+.chapters section,.people section{padding-top:24px}
+.chapters section h2,.people h2{margin-top:0}
+.dates h2{margin-top:42px}
+.inner .dates table{margin-top:16px}
+#nav ul{border-top:3px solid #248f96}
+
 h2,caption{color:#0b2845;font-size:1.5em;margin:32px 0 14px}
 h3{font-size:1.16em}
 th,td{font-size:.9em}
@@ -39,12 +41,23 @@ footer a{color:#bfe9ee}
 .bottom{padding:28px 0}
 @media(max-width:800px){
  .layout-2027{font-size:18px}
+ #nav>li:hover{color:var(--nav)}
  nav{position:absolute;right:4%;top:16px;padding:0 20px;border:none;border-radius:5px}
  body.layout-2027 #nav{left:auto;right:0;width:min(360px,92vw);max-height:70vh}
  .edition-banner{padding:16px 4% 26px}
- .mast .edition-brand{display:block;font-size:clamp(22px,6vw,31px)}
+ .mast .edition-brand{display:block;font-size:clamp(20px,5.5vw,29px);line-height:1.32;text-wrap:balance}
  .edition-brand img{width:110px;margin-bottom:20px}
- .edition-brand strong{font-size:1.35em}
- main{width:92%;padding-block:48px}
- .related{gap:6px 15px}
+ .edition-brand strong{font-size:clamp(30px,9vw,44px);margin-bottom:8px}
+ .edition-brand span+span{font-size:.88em;margin-top:10px}
+ .edition-banner:before{background:linear-gradient(165deg,#edfaff38,#edfaffdc 76%,#e7f8ffb8)}
+ .edition-banner .city img{object-position:36% 50%}
+ .overview>div>p,.page-heading p{font-size:1.13em}
+ h1{font-size:clamp(31px,8.25vw,38px)}
+ .focus{font-size:17px;margin-bottom:10px}
+ .lead h1{line-height:1.16}
+ .menu-button span{display:none}
+ .menu-button::after{content:"+"}
+ .menu-button[aria-expanded=true]::after{content:"−"}
+ main{width:90%;padding-block:38px 54px}
+ .news h2,.dates h2{margin-top:28px}
 }
