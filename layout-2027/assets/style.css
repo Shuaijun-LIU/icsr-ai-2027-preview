@@ -8,8 +8,8 @@ License: GPL-2.0-or-later
 .layout-2027{--bg:#fff;--ink:#091621;--link:#006581;--ring:#ce591f;--rule:#c4d9df;--max:750px;--menu:#fff;--nav:#092845;--hover:#e6f4f4;font:20px/1.6 "PT Sans","Helvetica Neue",Arial,sans-serif}
 .edition-banner{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(300px,26.8vw,450px);padding:38px 10%}
 .edition-banner .city,.edition-banner:before{position:absolute;inset:0;z-index:-2;max-width:none}
-.edition-banner .city img{width:100%;height:100%;object-fit:cover;object-position:50% 46%}
-.edition-banner:before{content:"";z-index:-1;background:linear-gradient(90deg,#e7f8ff9c 0%,#ebfaffab 50%,#edfbff40 100%)}
+.edition-banner .city img{width:100%;height:100%;object-fit:cover;object-position:50% 34%}
+.edition-banner:before{content:"";z-index:-1;background:linear-gradient(90deg,#e7f8ffac 0%,#ebfaffae 47%,#edfbff0d 90%)}
 .mast .edition-brand{display:flex;align-items:center;gap:clamp(32px,5vw,88px);font-weight:700;color:#052445;line-height:1.28;font-size:clamp(21px,2.05vw,36px);text-shadow:0 1px 2px #fff,0 0 16px #f6fdff}
 .edition-brand img{width:clamp(124px,14vw,210px)}
 .edition-brand strong{font-size:1.72em;line-height:1.15;display:block;margin-bottom:.14em}
